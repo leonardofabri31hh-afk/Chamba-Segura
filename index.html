@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChambaSegura Perú</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Montserrat:ital,wght@1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <div class="fondo-enca">
+    <section class="enca">
+
+      <!-- logo -->
+      <a class="logo" href="#inicio" aria-label="ChambaSegura Perú, inicio">
+        <img src="img/logo.jpg" alt="">
+        <div class="logo-cs">
+          <div class="nombre"><span>Chamba</span><span>Segura</span></div>
+          <div class="lema">TU TRABAJO, CON CONFIANZA</div>
+        </div>
+      </a>
+
+      <!-- menú -->
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#funcion">Cómo funciona</a>
+        <a href="#verificacion">Mi seguridad</a>
+        <a href="#solicitar">Para técnicos</a>
+        <a href="#resenas">Reseñas</a>
+        <a class="boton" href="#servicios">Pedir servicios</a>
+        <a class="boton" href="#solicitar">Ofrecer mis servicios</a>
+      </nav>
+
+    </section>
+  </div>
+</header>
+
+<!-- CARRUSEL -->
+<section class="carrusel">
+  <div class="pista">
+    <div class="slide" style="--fondo:url('img/feliz_navidad.jpg')"><img src="img/feliz_navidad.jpg" alt="Feliz Navidad"></div>
+    <div class="slide" style="--fondo:url('img/imagen2.jpg')"><img src="img/imagen2.jpg" alt="Personaje con gorro navideño"></div>
+    <div class="slide" style="--fondo:url('img/imagen3.jpg')"><img src="img/imagen3.jpg" alt="Familia decorando el árbol"></div>
+    <div class="slide" style="--fondo:url('img/imagen4.jpg')"><img src="img/imagen4.jpg" alt="Capibara navideño con su árbol"></div>
+  </div>
+  <button type="button" class="ant" aria-label="Anterior">‹</button>
+  <button type="button" class="sig" aria-label="Siguiente">›</button>
+</section>
+
+  <!-- inicio -->
+  <section id="inicio">
+    <div class="fondo-intro"></div>
+    <div class="intro">
+      <div class="intro-texto">
+        <h1><b>BUSCA TU TÉCNICO DE ACUERDO <br>A TU NECESIDAD.</b></h1>
+
+        <p>Chamba Segura te ofrece técnicos seguros y confiables. <b>Busca y encuentra.</b></p>
+
+        <!-- servicios -->
+        <div class="box" id="servicios">
+          <form class="search" id="buscador">
+            <label class="field">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+               <input id="que" required placeholder="¿Qué necesitas?" autocomplete="off">
+            </label>
+
+            <label class="field distrito">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <input id="distrito" required placeholder="Tu distrito" autocomplete="off">
+            </label>
+
+            <button type="button" class="locate" id="gps" aria-label="Usar mi ubicación">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.5"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+            </button>
+
+            <button class="btn" type="submit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              Buscar
+            </button>
+          </form>
+          <br>
+          <div class="chips" id="chips">
+            <button class="chip" type="button">Gasfitero</button>
+            <button class="chip" type="button">Electricista</button>
+            <button class="chip" type="button">Pintor</button>
+            <button class="chip" type="button">Cerrajero</button>
+            <button class="chip" type="button">Albañil</button>
+            <button class="chip" type="button">Carpintero</button>
+            <button class="chip" type="button">Soporte técnico</button>
+          </div>
+        </div>
+      </div>
+
+      <img src="img/imagen.jpg" alt="Imagen del técnico">
+    </div>
+  </section>
+
+  
+  <!-- técnicos disponibles -->
+  <section class="tecnicos" id="tecnicos">
+    <h2 class="tecnicos-titulo">Técnicos disponibles</h2>
+    <p class="tecnicos-sub" id="conteo"></p>
+    <div class="tarjetas" id="tarjetas"></div>
+  </section>
+
+  <!-- cómo funciona -->
+  <div class="fondo-nudo" id="funcion">
+    <section class="nudo">
+      <div class="nudo-texto">
+        <section class="pasos-sec">
+  <h2 class="pasos-titulo">¿Cómo funciona ChambaSegura?</h2>
+  <ol class="pasos">
+    <li><b>Busca:</b> elige el oficio y tu distrito.</li>
+    <li><b>Elige:</b> revisa los técnicos disponibles, su experiencia y sus reseñas.</li>
+    <li><b>Contacta:</b> escríbele por WhatsApp o Gmail y acuerden el servicio.</li>
+    <li><b>Confirma:</b> recibe su ficha y un código de 4 dígitos que el técnico dirá al llegar.</li>
+    <li><b>Califica:</b> deja tu reseña cuando termine el trabajo.</li>
+    <li><b>¿Eres técnico?</b> Postula gratis, sin cobros, y empieza a recibir clientes.</li>
+  </ol>
+</section>
+      </div>
+
+      <img src="img/imagen1.jpg" alt="Imagen de bienvenida">
+    </section>
+  </div>
+
+  <!-- para técnico -->
+  <div class="fondo-cham" id="solicitar">
+    <section class="cham">
+      <div class="cham-texto">
+        <h2 class="cham-titulo">Encuentra chamba real, formal y sin estafas</h2>
+        <br>
+        <p>Conectamos talento con empresas y personas que requieran de su servicio. <b>Cero cobros por postular.</b></p>
+        <h5>Así se verá tu código de verificación: 4 7 2 9</h5>
+      </div>
+      <form class="postular" id="formPostular">
+        <h2>Postula y ofrece tu servicio</h2>
+
+        <label>Nombre completo
+          <input name="nombre" required maxlength="60" autocomplete="name" data-mayusculas>
+        </label>
+
+        <label>Oficio
+          <select name="oficio" required>
+            <option value="">Elige tu oficio</option>
+            <option>Gasfitero</option>
+            <option>Electricista</option>
+            <option>Pintor</option>
+            <option>Cerrajero</option>
+            <option>Albañil</option>
+            <option>Carpintero</option>
+            <option>Soporte técnico</option>
+          </select>
+        </label>
+
+        <div class="fila">
+          <label>Distrito
+            <input name="distrito" required maxlength="40">
+          </label>
+                    <label>Años de experiencia
+            <input name="experiencia" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required data-solo-numeros>
+          </label>
+        </div>
+
+        <div class="fila">
+          <label>Tarifa desde (S/)
+            <input name="tarifa" type="text" inputmode="numeric" pattern="[0-9]{1,4}" maxlength="4" required data-solo-numeros placeholder="50">
+          </label>
+          <label>DNI (8 dígitos)
+            <input name="dni" type="text" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" required data-solo-numeros placeholder="12345678" title="8 dígitos">
+          </label>
+        </div>
+
+        <label>WhatsApp (9 dígitos)
+          <input name="telefono" type="tel" inputmode="numeric" pattern="9[0-9]{8}" maxlength="9" required data-solo-numeros placeholder="987654321" title="9 dígitos, empezando con 9">
+        </label>
+
+        <label>Correo (Gmail)
+          <input name="correo" type="email" required maxlength="80" autocomplete="email" placeholder="tucorreo@gmail.com">
+        </label>
+
+        <label>Cuéntanos qué haces
+          <textarea name="descripcion" rows="3" required maxlength="250"></textarea>
+        </label>
+
+        <button class="btn" type="submit">Postular</button>
+
+        <p class="form-msg" id="msgPostulacion" hidden>¡Listo! Tu postulación ya aparece en <a href="#tecnicos">Técnicos disponibles</a>.</p>
+      </form>
+    </section>
+  </div>
+
+  <!-- verificación y seguridad -->
+<div class="fondo-verif" id="verificacion">
+  <section class="verif">
+  <h2 class="verif-titulo">Tu seguridad, primero</h2>
+  <p class="verif-sub">Así cuidamos que cada técnico que llega a tu casa sea de confianza.</p>
+
+  <div class="verif-grid">
+
+    <article class="verif-card">
+      <div class="verif-icono">
+        <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      </div>
+      <h3>Verificación previa</h3>
+      <p>Pedimos su DNI y antecedentes antes de aceptarlo. Solo los técnicos aprobados llevan la insignia de verificado.</p>
+      <span class="insignia">✔ Verificado</span>
+    </article>
+
+    <article class="verif-card">
+      <div class="verif-icono">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.7-2.2 3-2.2s2.5.7 3 2.2M14.5 10h4M14.5 13h3"/></svg>
+      </div>
+      <h3>Ficha del técnico</h3>
+      <p>Antes de que llegue, te enviamos su foto, nombre completo y número de DNI para que sepas exactamente quién va a tu casa.</p>
+    </article>
+
+    <article class="verif-card">
+      <div class="verif-icono">
+        <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+      </div>
+      <h3>Código de seguridad</h3>
+      <p>Recibes un código de 4 dígitos. El técnico debe decirlo al tocar la puerta para confirmar su identidad.</p>
+      <div class="codigo-ejemplo" aria-label="Ejemplo de código de 4 dígitos">
+        <span>4</span><span>7</span><span>2</span><span>9</span>
+      </div>
+    </article>
+
+    <article class="verif-card">
+      <div class="verif-icono">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </div>
+      <h3>Reseñas reales</h3>
+      <p>Consulta la sección de reseñas para ver la calificación y los comentarios de cada técnico antes de elegir.</p>
+      <span class="estrellas" aria-label="5 estrellas">★★★★★</span>
+    </article>
+
+    <article class="verif-card">
+      <div class="verif-icono">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+      </div>
+      <h3>Garantía ChambaSegura</h3>
+      <p>Si ocurre algún problema con el trabajo, ChambaSegura Perú te respalda.</p>
+    </article>
+  </div>
+  </section>
+</div>
+
+
+<!-- reseñas -->
+<div class="fondo-resenas" id="resenas">
+  <section class="resenas">
+
+  <h2 class="resenas-titulo">Reseñas de clientes a cada técnico</h2>
+  <p class="resenas-resumen" id="resumenResenas"></p>
+
+  <div class="resenas-cuerpo">
+
+    <form class="form-resena" id="formResena">
+      <h3>Deja tu reseña</h3>
+
+      <label>Tu nombre
+        <input name="autor" required maxlength="40" autocomplete="name" data-mayusculas>
+      </label>
+
+      <label>Técnico
+        <select name="tecnico" id="tecnicoResena" required>
+          <option value="">Elige un técnico</option>
+        </select>
+      </label>
+
+      <fieldset class="calificar">
+        <legend>Calificación</legend>
+        <div class="estrellas-input">
+          <input type="radio" name="estrellas" id="e5" value="5" required><label for="e5" title="5 estrellas">★</label>
+          <input type="radio" name="estrellas" id="e4" value="4"><label for="e4" title="4 estrellas">★</label>
+          <input type="radio" name="estrellas" id="e3" value="3"><label for="e3" title="3 estrellas">★</label>
+          <input type="radio" name="estrellas" id="e2" value="2"><label for="e2" title="2 estrellas">★</label>
+          <input type="radio" name="estrellas" id="e1" value="1"><label for="e1" title="1 estrella">★</label>
+        </div>
+      </fieldset>
+
+      <label>Comentario
+        <textarea name="comentario" rows="3" required maxlength="200"></textarea>
+      </label>
+
+      <button class="btn" type="submit">Publicar reseña</button>
+
+      <p class="form-msg" id="msgResena" hidden>¡Gracias! Tu reseña ya aparece en la lista.</p>
+    </form>
+
+        <div class="lista-resenas" id="listaResenas"></div>
+  </div>
+
+  </section>
+</div>
+
+<!--foter-->
+<footer>
+  <div class="fondo-foter">
+    <section class="foter">
+
+      <!-- Columna izquierda -->
+      <div class="foter-info">
+          <!-- logo -->
+      <a class="logo" href="#inicio" aria-label="ChambaSegura Perú, inicio">
+        <img src="img/logo.jpg" alt="">
+        <div class="logo-cs">
+          <div class="nombre"><span>Chamba</span><span>Segura</span></div>
+          <div class="lema">TU TRABAJO, CON CONFIANZA</div>
+        </div>
+      </a>
+        <p>Conectamos hogares y empresas peruanas con profesionales verificados de tu zona.</p>
+        <a class="boton" href="#solicitar">Ser Técnico</a>
+
+        <ul class="redes">
+  <!-- TikTok -->
+  <li>
+    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(-1,0.8)" stroke="#25F4EE">
+          <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/>
+          <path d="M14 3c.3 2.5 2 4.2 5 4.5"/>
+        </g>
+        <g transform="translate(1,-0.8)" stroke="#FE2C55">
+          <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/>
+          <path d="M14 3c.3 2.5 2 4.2 5 4.5"/>
+        </g>
+        <g stroke="#000">
+          <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/>
+          <path d="M14 3c.3 2.5 2 4.2 5 4.5"/>
+        </g>
+      </svg>
+    </a>
+  </li>
+
+  <!-- Instagram -->
+  <li>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="url(#igGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <defs>
+          <linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#FEDA75"/>
+            <stop offset="0.35" stop-color="#FA7E1E"/>
+            <stop offset="0.6" stop-color="#D62976"/>
+            <stop offset="1" stop-color="#4F5BD5"/>
+          </linearGradient>
+        </defs>
+        <rect x="3" y="3" width="18" height="18" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="0.6" fill="url(#igGrad)"/>
+      </svg>
+    </a>
+  </li>
+
+  <!-- Facebook -->
+  <li>
+    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="11" fill="#1877F2"/>
+        <path fill="#fff" d="M13.5 22v-8h2.6l.4-3h-3V9.2c0-.9.3-1.5 1.600-1.500H16.600V5.100c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.400-4 4.100V11H7.500v3h2.700v8z"/>
+      </svg>
+    </a>
+  </li>
+</ul>
+      </div>
+
+      <!-- Columna derecha -->
+      <div class="foter-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Buscar técnicos</a></li>
+          <li><a href="#funcion">Cómo funciona</a></li>
+          <li><a href="#verificacion">Mi seguridad</a></li>
+          <li><a href="#solicitar">Para técnicos</a></li>
+          <li><a href="#resenas">Reseñas</a></li>
+        </ul>
+      </div>
+
+    </section>
+    <p class="foter-pie">© 2026 ChambaSegura Perú · Proyecto académico, UCH · Ing. de Sistemas e Informática</p>
+  </div>
+</footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
+
